@@ -1,6 +1,6 @@
 {
     "id": "java",
-    "version": "4.0.2",
+    "version": "4.0.3",
     "name": "Java",
     "description": "Develop Java applications. Includes the JDK and Java extensions.",
     "documentationURL": "https://github.com/devcontainers/templates/tree/main/src/java",
@@ -11,16 +11,18 @@
             "type": "string",
             "description": "Java version (use -bookworm, or -bullseye variants on local arm64/Apple Silicon):",
             "proposals": [
-                "21-bookworm",
+                "25-bookworm",
+				"21-bookworm",
                 "17-bookworm",
                 "11-bookworm",
                 "8-bookworm",
+                "25-bullseye",
                 "21-bullseye",
                 "17-bullseye",
                 "11-bullseye",
                 "8-bullseye"
             ],
-            "default": "21-bullseye"
+            "default": "25-bullseye"
         },
         "installMaven": {
             "type": "boolean",
